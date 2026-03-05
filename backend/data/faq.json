@@ -1,4 +1,5 @@
 [
+    
     {
         "question": "What is the admission process?",
         "answer": "Admissions are conducted through the Maharashtra CET (MHT-CET) CAP rounds. Students need to register on the official DTE Maharashtra portal, fill in preferences, and secure a seat based on their merit rank."
@@ -98,5 +99,145 @@
     {
         "question": "Are there any anti-ragging policies?",
         "answer": "The college has a strict zero-tolerance policy against ragging. There is an active Anti-Ragging Committee and a confidential helpline. Any incidents can be reported to the committee or directly to the AICTE anti-ragging portal."
-    }
+    },
+     {
+    "question": "What is KJ College of Engineering and Management Research?",
+    "answer": "KJ College of Engineering and Management Research (KJCOEMR) is an engineering institute in Pune that offers undergraduate and postgraduate programs in engineering."
+  },
+  {
+    "question": "Where is KJCOEMR located?",
+    "answer": "KJ College of Engineering and Management Research is located in Kondhwa, Pune, Maharashtra."
+  },
+  {
+    "question": "When was KJCOEMR established?",
+    "answer": "KJCOEMR was established in the year 2009."
+  },
+  {
+    "question": "Which university is KJCOEMR affiliated with?",
+    "answer": "KJCOEMR is affiliated with Savitribai Phule Pune University (SPPU)."
+  },
+  {
+    "question": "Is KJCOEMR approved by AICTE?",
+    "answer": "Yes, KJCOEMR is approved by the All India Council for Technical Education (AICTE) and the Directorate of Technical Education (DTE), Government of Maharashtra."
+  },
+  {
+    "question": "What is the vision of KJCOEMR?",
+    "answer": "The vision of KJCOEMR is to be a premier knowledge center of the nation for socio-economic development."
+  },
+  {
+    "question": "What is the mission of KJCOEMR?",
+    "answer": "The mission of KJCOEMR is to provide education that combines rigorous academics with innovation and problem-based learning practices."
+  },
+  {
+    "question": "What undergraduate courses are offered at KJCOEMR?",
+    "answer": "The college offers B.E. programs in Civil Engineering, Computer Engineering, Electrical Engineering, Electronics and Telecommunication Engineering, Mechanical Engineering, Electronics Engineering (VLSI Design & Technology), and Electronics & Communication Engineering (Advanced Communication Technology)."
+  },
+  {
+    "question": "What postgraduate courses are available at KJCOEMR?",
+    "answer": "Postgraduate courses include M.E. programs in Computer Engineering, Computer Networks, Structural Engineering, and Design Engineering."
+  },
+  {
+    "question": "What is the intake capacity for Computer Engineering?",
+    "answer": "The intake capacity for Computer Engineering is 180 students."
+  },
+  {
+    "question": "What is the intake capacity for Civil Engineering?",
+    "answer": "The intake capacity for Civil Engineering is 60 students."
+  },
+  {
+    "question": "What is the intake capacity for Mechanical Engineering?",
+    "answer": "The intake capacity for Mechanical Engineering is 90 students."
+  },
+  {
+    "question": "What is the intake capacity for Electrical Engineering?",
+    "answer": "The intake capacity for Electrical Engineering is 60 students."
+  },
+  {
+    "question": "What is the intake capacity for Electronics and Telecommunication Engineering?",
+    "answer": "The intake capacity for Electronics and Telecommunication Engineering is 60 students."
+  },
+  {
+    "question": "What is the intake capacity for Electronics Engineering (VLSI Design & Technology)?",
+    "answer": "The intake capacity for Electronics Engineering (VLSI Design & Technology) is 60 students."
+  },
+  {
+    "question": "Does KJCOEMR provide hostel facilities?",
+    "answer": "Yes, KJCOEMR provides hostel facilities for students."
+  },
+  {
+    "question": "Does the college have a library?",
+    "answer": "Yes, the college has a large library with academic resources and study materials."
+  },
+  {
+    "question": "Does the college have sports facilities?",
+    "answer": "Yes, the college provides sports facilities including a football ground and playground."
+  },
+  {
+    "question": "Is there a swimming pool on campus?",
+    "answer": "Yes, the campus has an Olympic-size swimming pool."
+  },
+  {
+    "question": "Does the college provide transportation services?",
+    "answer": "Yes, transportation services are available for students."
+  },
+  {
+    "question": "Does the campus have ATM facilities?",
+    "answer": "Yes, ATM facilities are available on campus."
+  },
+  {
+    "question": "Does KJCOEMR have industry collaborations?",
+    "answer": "Yes, the college has signed multiple MoUs with industry partners for internships and placements."
+  },
+  {
+    "question": "What is the highest placement package offered at KJCOEMR?",
+    "answer": "The highest placement package offered is approximately 36 LPA."
+  },
+  {
+    "question": "What is the average placement package at KJCOEMR?",
+    "answer": "The average placement package is around 4.5 LPA."
+  },
+  {
+    "question": "Which companies recruit from KJCOEMR?",
+    "answer": "Companies such as Amazon, Infosys, Wipro, IBM, TCS, Tech Mahindra, Persistent, Hexaware, Tata Motors, and many others recruit from KJCOEMR."
+  },
+  {
+    "question": "How many placement offers were made in recent years?",
+    "answer": "More than 878 placement offers were made in the last three academic years."
+  },
+  {
+    "question": "Does the college provide internship opportunities?",
+    "answer": "Yes, the college collaborates with companies and organizations to provide internship opportunities."
+  },
+  {
+    "question": "Does KJCOEMR provide training for placements?",
+    "answer": "Yes, the college provides around 200 hours of training in aptitude, soft skills, and technical subjects."
+  },
+  {
+    "question": "Are research activities encouraged at KJCOEMR?",
+    "answer": "Yes, students and faculty actively participate in research activities and publish papers in journals and conferences."
+  },
+  {
+    "question": "Does the college conduct hackathons and competitions?",
+    "answer": "Yes, students participate in hackathons like Smart India Hackathon, IBM Hackathon, and other technical competitions."
+  },
+  {
+    "question": "What facilities are available for Computer Engineering students?",
+    "answer": "Computer Engineering students have access to advanced laboratories, 1:1 student-computer ratio, high-speed internet, and AI research facilities."
+  },
+  {
+    "question": "What research areas are explored in Computer Engineering?",
+    "answer": "Research areas include Artificial Intelligence, Machine Learning, IoT, Blockchain, Cloud Computing, and Healthcare Informatics."
+  },
+  {
+    "question": "Does the Electrical Engineering department conduct research?",
+    "answer": "Yes, research areas include renewable energy systems, electric vehicles, power systems, and AI applications in electrical systems."
+  },
+  {
+    "question": "What activities are conducted for student development?",
+    "answer": "The college organizes workshops, seminars, technical competitions, cultural events, and sports activities."
+  },
+  {
+    "question": "Does the college support entrepreneurship?",
+    "answer": "Yes, the college supports entrepreneurship through innovation programs, startups, and industry collaboration."
+  }
 ]

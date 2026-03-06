@@ -387,10 +387,7 @@
         "question": "What training programs are offered for placements?",
         "answer": "Students receive training in aptitude, technical skills, and soft skills."
     },
-    {
-        "question": "How many hours of placement training are provided?",
-        "answer": "Approximately 200 hours of training."
-    },
+   
     {
         "question": "What is the highest package offered to students?",
         "answer": "The highest package is around 36 LPA."
@@ -570,5 +567,9 @@
     {
         "question": "Does the college support student research publications?",
         "answer": "Yes, students publish research papers and participate in conferences."
+    },
+    {
+        "question": "how many branches are there in KJCOEMR?",
+        "answer": "KJCOEMR offers 7 branches in undergraduate engineering programs."
     }
 ]
